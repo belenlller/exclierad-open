@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Limpieza de importaciones de medios abandonadas (revisión de seguridad 2.0, B2; docs/MEDIOS_DISCOS.md). Cada
+  15 minutos borra los archivos de las que nadie envió ni descartó pasadas medios.quota.import_hours (2 horas para
+  las cuentas del demo público). Solo hace falta si el servidor no corre `schedule:run`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.medios-limpiar</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>rad:medios-limpiar</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartInterval</key><integer>900</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/medios-limpiar.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/medios-limpiar.log</string>
+</dict>
+</plist>

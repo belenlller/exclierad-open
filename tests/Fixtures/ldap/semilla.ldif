@@ -1,0 +1,92 @@
+# Directorio de laboratorio, datos 100 % ficticios (dominio reservado .test). Contraseñas solo de
+# prueba, documentadas en tests/Feature/LdapLabServerTest.php; nunca se usan fuera del laboratorio.
+dn: dc=ejemplo,dc=test
+objectClass: dcObject
+objectClass: organization
+dc: ejemplo
+o: Hospital de Prueba
+
+dn: ou=usuarios,dc=ejemplo,dc=test
+objectClass: organizationalUnit
+ou: usuarios
+
+dn: ou=grupos,dc=ejemplo,dc=test
+objectClass: organizationalUnit
+ou: grupos
+
+dn: ou=servicios,dc=ejemplo,dc=test
+objectClass: organizationalUnit
+ou: servicios
+
+# Cuenta de servicio: solo lectura del directorio (ACL en levantar-slapd.sh). Clave: Servicio-Lab-2026
+dn: cn=servicio-rad,ou=servicios,dc=ejemplo,dc=test
+objectClass: organizationalRole
+objectClass: simpleSecurityObject
+cn: servicio-rad
+userPassword: {SSHA}1I1PgPIMDaowADuyfXqEMcrgyOxLg+uN
+
+# Radióloga activa. Clave: Lab-Ana-2026
+dn: uid=ana.medica,ou=usuarios,dc=ejemplo,dc=test
+objectClass: inetOrgPerson
+uid: ana.medica
+cn: Ana Prueba Uno
+sn: Prueba Uno
+mail: ana.medica@ejemplo.test
+userPassword: {SSHA}Yv6i3gojue6GOVUUGo6aC0s7x3CIm6Tk
+
+# Técnico activo. Clave: Lab-Beto-2026
+dn: uid=beto.tecnico,ou=usuarios,dc=ejemplo,dc=test
+objectClass: inetOrgPerson
+uid: beto.tecnico
+cn: Beto Prueba Dos
+sn: Prueba Dos
+mail: beto.tecnico@ejemplo.test
+userPassword: {SSHA}zuWkhEywKsUMjGe9HYtuTg52nSG7X7ft
+
+# Desactivada en el directorio (employeeType=inactivo; el filtro de usuario la excluye). Clave: Lab-Carla-2026
+dn: uid=carla.inactiva,ou=usuarios,dc=ejemplo,dc=test
+objectClass: inetOrgPerson
+uid: carla.inactiva
+cn: Carla Prueba Tres
+sn: Prueba Tres
+employeeType: inactivo
+userPassword: {SSHA}VahSNniohbTXSUNPk8s6DRAALy1PMi+B
+
+# Activo pero sin grupo mapeado. Clave: Lab-Dario-2026
+dn: uid=dario.singrupo,ou=usuarios,dc=ejemplo,dc=test
+objectClass: inetOrgPerson
+uid: dario.singrupo
+cn: Dario Prueba Cuatro
+sn: Prueba Cuatro
+userPassword: {SSHA}jI6eFIzZbTR79ppVZslp2QGRkakw4PB3
+
+# En dos grupos mapeados (técnicos y recepción). Clave: Lab-Eva-2026
+dn: uid=eva.doble,ou=usuarios,dc=ejemplo,dc=test
+objectClass: inetOrgPerson
+uid: eva.doble
+cn: Eva Prueba Cinco
+sn: Prueba Cinco
+userPassword: {SSHA}SbLrgSRF+K86T+eBr6ZU9rBmJc9FoOB5
+
+dn: cn=rad-radiologos,ou=grupos,dc=ejemplo,dc=test
+objectClass: groupOfNames
+cn: rad-radiologos
+member: uid=ana.medica,ou=usuarios,dc=ejemplo,dc=test
+member: uid=carla.inactiva,ou=usuarios,dc=ejemplo,dc=test
+
+dn: cn=rad-tecnicos,ou=grupos,dc=ejemplo,dc=test
+objectClass: groupOfNames
+cn: rad-tecnicos
+member: uid=beto.tecnico,ou=usuarios,dc=ejemplo,dc=test
+member: uid=eva.doble,ou=usuarios,dc=ejemplo,dc=test
+
+dn: cn=rad-recepcion,ou=grupos,dc=ejemplo,dc=test
+objectClass: groupOfNames
+cn: rad-recepcion
+member: uid=eva.doble,ou=usuarios,dc=ejemplo,dc=test
+
+# Grupo que nadie mapea: pertenecer a él no da acceso.
+dn: cn=otros,ou=grupos,dc=ejemplo,dc=test
+objectClass: groupOfNames
+cn: otros
+member: uid=dario.singrupo,ou=usuarios,dc=ejemplo,dc=test

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Laravel Reverb, servidor WebSocket de la colaboración en tiempo real (docs/COLABORACION.md).
+  Plantilla: cambiar INSTANCIA, el usuario y las rutas al release real. Va en
+  /Library/LaunchDaemons/com.INSTANCIA.reverb.plist. Escucha solo en 127.0.0.1: nginx le pasa /app y /apps.
+  Al desplegar un release nuevo se reinicia (launchctl kickstart -k system/com.INSTANCIA.reverb) para que tome
+  el código y la configuración nuevos; `php artisan reverb:restart` también lo hace si hay caché compartida.
+  NumberOfFiles: cada conexión abierta es un descriptor; 10240 alcanza para varios miles de estaciones.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.reverb</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>reverb:start</string>
+    <string>--host=127.0.0.1</string>
+    <string>--port=8080</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>10</integer>
+  <key>SoftResourceLimits</key>
+  <dict><key>NumberOfFiles</key><integer>10240</integer></dict>
+  <key>HardResourceLimits</key>
+  <dict><key>NumberOfFiles</key><integer>10240</integer></dict>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/reverb.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/reverb.log</string>
+</dict>
+</plist>

@@ -1,0 +1,51 @@
+[
+ {
+  "paciente": "pac-01",
+  "modalidad": "MG",
+  "estudio": "Mastografía bilateral de tamizaje",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.1",
+  "accession": "DEMO-0001"
+ },
+ {
+  "paciente": "pac-03",
+  "modalidad": "CT",
+  "estudio": "Tomografía simple de cráneo",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.2",
+  "accession": "DEMO-0002"
+ },
+ {
+  "paciente": "pac-04",
+  "modalidad": "US",
+  "estudio": "Ultrasonido obstétrico segundo trimestre",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.3",
+  "accession": "DEMO-0003"
+ },
+ {
+  "paciente": "pac-05",
+  "modalidad": "CR",
+  "estudio": "Radiografía de tórax PA",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.4",
+  "accession": "DEMO-0004"
+ },
+ {
+  "paciente": "pac-06",
+  "modalidad": "MR",
+  "estudio": "Resonancia magnética de rodilla derecha",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.5",
+  "accession": "DEMO-0005"
+ },
+ {
+  "paciente": "pac-07",
+  "modalidad": "US",
+  "estudio": "Ultrasonido de tiroides",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.6",
+  "accession": "DEMO-0006"
+ },
+ {
+  "paciente": "pac-08",
+  "modalidad": "CR",
+  "estudio": "Radiografía de tórax PA (ingreso laboral)",
+  "study_instance_uid": "1.2.826.0.1.3680043.10.999.7",
+  "accession": "DEMO-0007"
+ }
+]

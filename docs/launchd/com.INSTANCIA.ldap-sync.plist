@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Sincronización con el directorio LDAP o AD (docs/LDAP.md): cada hora actualiza rol y unidad y da de baja a
+  quien salió del directorio. Desde la revisión de seguridad 2.0 (I1) un intento de acceso ya no da de baja por
+  ausencia, así que en una instalación con LDAP_ENABLED este LaunchDaemon es el que aplica esas bajas. Solo hace
+  falta si el servidor no corre `schedule:run`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.ldap-sync</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>ldap:sync</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartInterval</key><integer>3600</integer>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/ldap-sync.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/ldap-sync.log</string>
+</dict>
+</plist>

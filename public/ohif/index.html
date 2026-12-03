@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="theme-color" content="#000000"/><meta name="mobile-web-app-capable" content="yes"/><meta name="application-name" content="Visor DICOM"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/><meta name="apple-mobile-web-app-title" content="Visor DICOM"/><meta name="msapplication-TileColor" content="#fff"/><meta name="msapplication-TileImage" content="/ohif/assets/mstile-144x144.png"/><meta name="msapplication-config" content="/ohif/assets/browserconfig.xml"/><script>console.time('scriptToView');
+      window.PUBLIC_URL = '/ohif/';</script><link rel="manifest" href="/ohif/manifest.json"/><link rel="shortcut icon" href="/ohif/assets/favicon.ico"/><link rel="icon" type="image/png" sizes="16x16" href="/ohif/assets/favicon-16x16.png"/><link rel="icon" type="image/png" sizes="32x32" href="/ohif/assets/favicon-32x32.png"/><link rel="apple-touch-icon" sizes="57x57" href="/ohif/assets/apple-touch-icon-57x57.png"/><link rel="apple-touch-icon" sizes="60x60" href="/ohif/assets/apple-touch-icon-60x60.png"/><link rel="apple-touch-icon" sizes="72x72" href="/ohif/assets/apple-touch-icon-72x72.png"/><link rel="apple-touch-icon" sizes="76x76" href="/ohif/assets/apple-touch-icon-76x76.png"/><link rel="apple-touch-icon" sizes="114x114" href="/ohif/assets/apple-touch-icon-114x114.png"/><link rel="apple-touch-icon" sizes="120x120" href="/ohif/assets/apple-touch-icon-120x120.png"/><link rel="apple-touch-icon" sizes="144x144" href="/ohif/assets/apple-touch-icon-144x144.png"/><link rel="apple-touch-icon" sizes="152x152" href="/ohif/assets/apple-touch-icon-152x152.png"/><link rel="apple-touch-icon" sizes="167x167" href="/ohif/assets/apple-touch-icon-167x167.png"/><link rel="apple-touch-icon" sizes="180x180" href="/ohif/assets/apple-touch-icon-180x180.png"/><link rel="apple-touch-icon" sizes="1024x1024" href="/ohif/assets/apple-touch-icon-1024x1024.png"/><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 480px) and (-webkit-device-pixel-ratio: 1)" href="/ohif/assets/apple-touch-startup-image-320x460.png"/><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 480px) and (-webkit-device-pixel-ratio: 2)" href="/ohif/assets/apple-touch-startup-image-640x920.png"/><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)" href="/ohif/assets/apple-touch-startup-image-640x1096.png"/><link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)" href="/ohif/assets/apple-touch-startup-image-750x1294.png"/><link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 3)" href="/ohif/assets/apple-touch-startup-image-1182x2208.png"/><link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 3)" href="/ohif/assets/apple-touch-startup-image-1242x2148.png"/><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 1)" href="/ohif/assets/apple-touch-startup-image-748x1024.png"/><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 1)" href="/ohif/assets/apple-touch-startup-image-768x1004.png"/><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 2)" href="/ohif/assets/apple-touch-startup-image-1496x2048.png"/><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 2)" href="/ohif/assets/apple-touch-startup-image-1536x2008.png"/><link rel="icon" type="image/png" sizes="228x228" href="/ohif/assets/coast-228x228.png"/><link rel="yandex-tableau-widget" href="/ohif/assets/yandex-browser-manifest.json"/><script rel="preload" as="script" src="/ohif/app-config.js?v=20261119a"></script><script src="/ohif/exclie/visor-exclie.js?v=20261123m001"></script><script src="/ohif/exclie/m2-calculos.js?v=20261119m2"></script><script src="/ohif/exclie/visor-m2.js?v=20261119m2g"></script><script src="/ohif/exclie/colaboracion.js?v=20261119a"></script><script src="/ohif/exclie/demo-aviso.js?v=20261119d"></script><script rel="preload" as="script" type="module" src="/ohif/init-service-worker.js"></script><title>Visor DICOM</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css?family=Inter:100,300,400,500,700&display=swap" rel="stylesheet" rel="preload" as="style"/><script>function browserImportFunction(moduleId) {
+        return import(moduleId);
+      }</script><script defer="defer" src="/ohif/app.bundle.5b5f7e6b3b7056ba720c.js"></script><link href="/ohif/app.bundle.css" rel="stylesheet"><style>
+/* Altura estática del contenedor ANTES de que cargue el JS de OHIF.
+   Sin esto, #root nace con altura 0 hasta que OHIF le aplica clases Tailwind
+   en runtime: el viewport de Cornerstone se crea a 0x0, su render-target GPU
+   nace vacío y la imagen queda NEGRA aunque luego la ventana tenga tamaño
+   ("Ignoring resize when viewports have size 0"). Fijar la cadena html/body/#root
+   garantiza que el viewport se cree ya con tamaño y renderice en el primer pintado. */
+html, body, #root { height: 100%; }
+body { margin: 0; }
+/* Hide OHIF investigational use dialog and banner */
+[data-cy="investigational-use-dialog"],
+[class*="InvestigationalUseDialog"],
+[class*="investigational"],
+.ohif-modal[class*="investigational"] { display:none !important; }
+/* Auto-dismiss overlay backdrop if dialog was hidden */
+.fixed.inset-0.z-50.bg-overlay { display:none !important; }
+</style><script>
+/* Pre-dismiss investigational dialog via storage */
+localStorage.setItem('investigationalUseDialog','{"option":"never"}');
+sessionStorage.setItem('investigationalUseDialog','dismissed');
+</script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="react-portal"></div><div id="root"></div><script>
+/* Auto-reparación del race de tamaño 0 en Cornerstone3D.
+   En este build (OHIF 3.9.2 / cornerstone 1.84.x), el viewport principal se crea
+   cuando su elemento aún mide 0px (el render-target GPU nace vacío) y queda NEGRO,
+   aunque el dato esté cargado. Ni resize ni un re-render lo reviven: sólo RECREAR el
+   viewport (enableElement + setStack) cuando el elemento ya tiene tamaño. useCPURendering
+   NO es opción aquí (su getCameraCPU crashea la ruta). Este watcher detecta el viewport
+   con imagen pero en negro y lo recrea UNA vez. Todo va en try/catch: si algo falla,
+   no empeora el estado (peor caso = mismo negro). */
+(function () {
+  function canvasIsBlack(vp) {
+    try {
+      var c = vp.canvas; if (!c || !c.width) return false;
+      var t = document.createElement('canvas'); t.width = c.width; t.height = c.height;
+      var x = t.getContext('2d'); x.drawImage(c, 0, 0);
+      var cx = (c.width / 2) | 0, cy = (c.height / 2) | 0;
+      for (var i = 0; i < 6; i++) {
+        var p = x.getImageData(cx + (i * 40 - 100), cy, 1, 1).data;
+        if (p[0] || p[1] || p[2]) return false;
+      }
+      return true;
+    } catch (e) { return false; }
+  }
+  function pass() {
+    var cs = window.cornerstone;
+    if (!cs || !cs.getRenderingEngines) return false;
+    var engines = cs.getRenderingEngines(); if (!engines.length) return false;
+    var fixed = false;
+    engines.forEach(function (eng) {
+      if (!eng || (eng.id && (eng.id[0] === '_' || eng.id.indexOf('thumb') !== -1))) return;
+      var vps; try { vps = eng.getViewports(); } catch (e) { return; }
+      vps.forEach(function (vp) {
+        try {
+          if (!vp.getImageData || !vp.getImageData()) return;          // sin imagen aún
+          var el = vp.element; if (!el || !el.offsetWidth || !el.offsetHeight) return; // sin tamaño aún
+          if (!canvasIsBlack(vp)) return;                              // ya pinta: nada que hacer
+          var id = vp.id, type = vp.type, def = vp.defaultOptions;
+          var imageIds = vp.getImageIds ? vp.getImageIds() : null; if (!imageIds || !imageIds.length) return;
+          var idx = vp.getCurrentImageIdIndex ? vp.getCurrentImageIdIndex() : 0;
+          var imageId = (vp.getCurrentImageId && vp.getCurrentImageId()) || imageIds[idx] || imageIds[0];
+          var tc = document.createElement('canvas'); tc.width = 256; tc.height = 256;
+          /* El decode CPU previo (loadImageToCanvas) es lo que permite que el siguiente
+             render GPU del viewport recreado SÍ pinte. Sin él, recrear deja negro. */
+          Promise.resolve(cs.utilities.loadImageToCanvas({ canvas: tc, imageId: imageId })).then(function () {
+            eng.enableElement({ viewportId: id, element: el, type: type, defaultOptions: def });
+            return eng.getViewport(id).setStack(imageIds, idx);
+          }).then(function () { eng.getViewport(id).render(); }).catch(function () {});
+          fixed = true;
+        } catch (e) {}
+      });
+    });
+    return fixed;
+  }
+  var n = 0;
+  var iv = setInterval(function () { n++; var ok = false; try { ok = pass(); } catch (e) {} if (ok || n > 60) clearInterval(iv); }, 500);
+})();
+</script></body></html>

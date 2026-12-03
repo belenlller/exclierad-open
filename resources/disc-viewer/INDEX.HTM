@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visor de estudios</title>
+<link rel="stylesheet" href="VIEWER.CSS">
+</head>
+<body>
+<!-- Visor del disco: HTML, CSS y JavaScript sin dependencias ni red. Abre desde el disco (file://) en
+     cualquier navegador; los datos vienen en DATA.JS y las imágenes ya renderizadas en IMG/. -->
+<header class="top">
+  <div>
+    <h1 id="patient-name">Paciente</h1>
+    <p id="patient-meta" class="muted"></p>
+  </div>
+  <div class="right muted">
+    <span id="institution"></span>
+    <span id="generated"></span>
+  </div>
+</header>
+<main class="layout">
+  <aside class="side" id="side" aria-label="Estudios"></aside>
+  <section class="stage">
+    <div class="toolbar" role="toolbar" aria-label="Herramientas">
+      <span id="caption" class="caption"></span>
+      <span class="spacer"></span>
+      <div class="group" role="group" aria-label="Resolución">
+        <button id="res-low" type="button">Baja</button>
+        <button id="res-full" type="button" class="on">Completa</button>
+      </div>
+      <button id="fit" type="button" title="Ajustar a la ventana (F)">Ajustar</button>
+      <button id="one" type="button" title="Tamaño real, un pixel de pantalla por pixel de imagen (1)">1:1</button>
+      <button id="zoom-in" type="button" title="Acercar (+)">+</button>
+      <button id="zoom-out" type="button" title="Alejar (-)">-</button>
+      <label class="slider">Brillo <input id="bright" type="range" min="20" max="300" value="100"></label>
+      <label class="slider">Contraste <input id="contrast" type="range" min="20" max="300" value="100"></label>
+      <button id="invert" type="button" title="Invertir (I)">Invertir</button>
+      <button id="reset" type="button" title="Restablecer (R)">Restablecer</button>
+    </div>
+    <div class="viewport" id="viewport">
+      <img id="image" alt="" draggable="false">
+      <p id="empty" class="empty">Elige una serie a la izquierda.</p>
+    </div>
+    <div class="strip" id="strip" aria-label="Imágenes de la serie"></div>
+    <p class="hint muted">Rueda o flechas: imagen anterior o siguiente. Arrastrar: mover. Ctrl + rueda: acercar o alejar.
+      El informe firmado es el documento diagnóstico; este visor es para consulta.</p>
+  </section>
+</main>
+<script src="DATA.JS"></script>
+<script src="VIEWER.JS"></script>
+</body>
+</html>

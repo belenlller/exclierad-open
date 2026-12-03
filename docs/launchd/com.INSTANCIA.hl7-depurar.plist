@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Retención de la bitácora HL7 (docs/HL7.md, revisión de seguridad 2.0, I7): cada día a las 03:30 vacía el texto
+  de los mensajes de más de HL7_BITACORA_DIAS días (90). Solo hace falta si el servidor no corre `schedule:run`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.hl7-depurar</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>hl7:depurar</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>3</integer>
+    <key>Minute</key><integer>30</integer>
+  </dict>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/hl7-depurar.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/hl7-depurar.log</string>
+</dict>
+</plist>

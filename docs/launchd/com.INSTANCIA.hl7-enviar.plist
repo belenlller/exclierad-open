@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Despachador de la cola de salida HL7 (ORU/ORM), docs/HL7.md. Solo hace falta si el servidor no corre
+  `schedule:run` cada minuto. Proceso de larga vida: revisa la cola cada 10 s.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.hl7-enviar</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>hl7:enviar</string>
+    <string>--loop</string>
+    <string>--every=10</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>10</integer>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/hl7-enviar.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/hl7-enviar.log</string>
+</dict>
+</plist>

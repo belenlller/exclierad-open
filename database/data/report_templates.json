@@ -1,0 +1,97 @@
+[
+    {
+        "key": "rx_torax",
+        "name": "Tórax",
+        "body": "Proyección posteroanterior de tórax con adecuada inspiración y técnica. Tejidos blandos de la pared torácica sin alteraciones. Estructuras óseas visibles sin lesiones ni trazos de fractura. Tráquea central y de calibre normal. Mediastino de anchura normal. Silueta cardiaca de tamaño y morfología normales. Hilios pulmonares de aspecto habitual. Parénquima pulmonar sin consolidaciones, masas ni opacidades. Ángulos costofrénicos y cardiofrénicos libres. Hemidiafragmas de contorno regular y en posición habitual. Sin alteraciones radiológicas en el estudio actual."
+    },
+    {
+        "key": "rx_abdomen",
+        "name": "Abdomen",
+        "body": "Radiografía simple de abdomen. Distribución del gas intestinal dentro de lo normal, sin niveles hidroaéreos ni dilatación de asas. Sin imágenes que sugieran aire libre en la cavidad abdominal. Sombras hepática, esplénica y renales de tamaño y situación habituales. Líneas de los psoas visibles y simétricas. Sin calcificaciones anormales en la proyección de las vías urinarias ni biliares. Estructuras óseas visibles sin alteraciones."
+    },
+    {
+        "key": "rx_columna_lumbar",
+        "name": "Columna lumbar",
+        "body": "Proyecciones anteroposterior y lateral de columna lumbar. Alineación vertebral conservada, con lordosis fisiológica. Cuerpos vertebrales de altura y morfología normales, sin trazos de fractura ni lesiones líticas o blásticas. Espacios intervertebrales de altura conservada. Pedículos y elementos posteriores sin alteraciones. Articulaciones sacroiliacas visibles de aspecto normal. Tejidos blandos paravertebrales sin alteraciones."
+    },
+    {
+        "key": "rx_rodilla",
+        "name": "Rodilla",
+        "body": "Proyecciones anteroposterior y lateral de rodilla. Estructuras óseas con mineralización adecuada, sin trazos de fractura ni lesiones focales. Relaciones articulares conservadas. Compartimentos femorotibiales medial y lateral y articulación femoropatelar de amplitud normal. Rótula en posición habitual. Sin derrame articular evidente ni calcificaciones en los tejidos blandos."
+    },
+    {
+        "key": "rx_senos_paranasales",
+        "name": "Senos paranasales",
+        "body": "Proyecciones de senos paranasales. Senos maxilares, frontales y etmoidales con neumatización adecuada y transparencia conservada. Sin engrosamiento mucoso, niveles hidroaéreos ni opacidades. Tabique nasal en la línea media. Paredes óseas íntegras."
+    },
+    {
+        "key": "rx_mano",
+        "name": "Mano",
+        "body": "Proyecciones de ambas manos para comparación. Estructuras óseas de morfología y mineralización normales, sin trazos de fractura ni lesiones focales. Espacios articulares conservados y simétricos. Sin erosiones ni calcificaciones en tejidos blandos. Alineación conservada."
+    },
+    {
+        "key": "us_abdominal",
+        "name": "Ultrasonido abdominal",
+        "body": "Hígado de tamaño normal, contornos regulares y ecogenicidad homogénea, sin lesiones focales. Vías biliares intra y extrahepáticas de calibre normal. Vesícula biliar distendida, de pared delgada, sin litos ni lodo en su interior. Páncreas visible de ecogenicidad habitual. Bazo de tamaño y ecogenicidad normales. Riñones de tamaño y posición normales, con adecuada diferenciación corticomedular, sin litos ni dilatación de los sistemas colectores. Aorta abdominal de calibre normal en los segmentos visibles. Sin líquido libre en la cavidad abdominal."
+    },
+    {
+        "key": "us_pelvico",
+        "name": "Ultrasonido pélvico",
+        "body": "Útero en anteversión, de forma, tamaño y ecogenicidad normales, con miometrio homogéneo. Endometrio de grosor acorde con la fase del ciclo. Ovarios de tamaño y aspecto normales, sin imágenes quísticas ni sólidas. Sin masas anexiales. Vejiga con adecuada repleción y pared delgada. Sin líquido libre en el fondo de saco."
+    },
+    {
+        "key": "us_tiroides",
+        "name": "Ultrasonido de tiroides",
+        "body": "Glándula tiroides de situación habitual, con lóbulos e istmo de dimensiones normales. Parénquima de ecogenicidad homogénea, sin nódulos ni quistes. Vascularidad normal al estudio Doppler color. Sin adenomegalias cervicales de aspecto patológico. Estructuras vasculares del cuello sin alteraciones."
+    },
+    {
+        "key": "us_mamario",
+        "name": "Ultrasonido mamario",
+        "body": "Ultrasonido de ambas mamas. Piel y tejido celular subcutáneo de grosor normal. Tejido fibroglandular de distribución y ecogenicidad habituales, sin masas sólidas ni quísticas. Conductos no dilatados. Regiones axilares sin adenomegalias de aspecto patológico. Sin hallazgos (categoría BI-RADS 1)."
+    },
+    {
+        "key": "us_doppler_venoso_mi",
+        "name": "Ultrasonido Doppler venoso de miembro inferior",
+        "body": "Sistema venoso profundo del miembro inferior explorado desde la vena femoral común hasta las venas poplítea y tibiales visibles. Venas compresibles en toda su extensión, sin material ecogénico en su interior. Flujo espontáneo y fásico con la respiración, con aumento normal a la compresión distal. Sin datos de trombosis venosa profunda. Unión safenofemoral competente."
+    },
+    {
+        "key": "tc_craneo",
+        "name": "Tomografía de cráneo",
+        "body": "Tomografía de cráneo simple con cortes axiales. Parénquima cerebral de densidad normal, con adecuada diferenciación entre sustancia gris y sustancia blanca. Sin colecciones intra ni extraaxiales, hemorragias ni lesiones ocupativas. Sistema ventricular de tamaño y morfología normales, en la línea media. Cisternas de la base y surcos corticales de amplitud habitual. Fosa posterior sin alteraciones. Estructuras óseas de la bóveda y la base del cráneo íntegras. Senos paranasales visibles con transparencia conservada."
+    },
+    {
+        "key": "tc_torax",
+        "name": "Tomografía de tórax",
+        "body": "Tomografía de tórax simple con cortes axiales y reconstrucciones multiplanares. Parénquima pulmonar sin consolidaciones, masas ni lesiones nodulares. Vía aérea central permeable. Mediastino sin adenomegalias. Corazón de tamaño normal, sin derrame pericárdico. Grandes vasos de calibre normal. Sin derrame pleural. Estructuras óseas y tejidos blandos de la pared torácica sin alteraciones."
+    },
+    {
+        "key": "tc_abdomen_pelvis",
+        "name": "Tomografía de abdomen y pelvis",
+        "body": "Tomografía de abdomen y pelvis con medio de contraste intravenoso. Hígado de tamaño y densidad normales, con realce homogéneo y sin lesiones focales. Vesícula y vías biliares sin alteraciones. Páncreas, bazo y glándulas suprarrenales de aspecto normal. Riñones con realce simétrico, sin litos ni dilatación de los sistemas colectores. Asas intestinales de calibre y pared normales. Vejiga sin alteraciones. Sin adenomegalias, colecciones ni líquido libre. Estructuras óseas visibles sin lesiones."
+    },
+    {
+        "key": "rm_cerebro",
+        "name": "Resonancia magnética de cerebro",
+        "body": "Resonancia magnética de encéfalo en secuencias multiplanares ponderadas en T1, T2, FLAIR y difusión. Parénquima cerebral de intensidad de señal normal, sin lesiones focales ni restricción a la difusión. Sistema ventricular de tamaño normal y en la línea media. Surcos y cisternas de amplitud habitual. Estructuras de la fosa posterior sin alteraciones. Vacíos de flujo vasculares conservados. Sin colecciones extraaxiales."
+    },
+    {
+        "key": "rm_columna_lumbar",
+        "name": "Resonancia magnética de columna lumbar",
+        "body": "Resonancia magnética de columna lumbar en secuencias sagitales y axiales. Alineación conservada. Cuerpos vertebrales de altura y señal de médula ósea normales. Discos intervertebrales de altura e hidratación conservadas, sin protrusiones ni extrusiones. Conducto raquídeo y forámenes de amplitud normal. Cono medular de señal y posición habituales. Articulaciones facetarias sin alteraciones."
+    },
+    {
+        "key": "rm_rodilla",
+        "name": "Resonancia magnética de rodilla",
+        "body": "Resonancia magnética de rodilla en secuencias multiplanares. Meniscos medial y lateral de morfología y señal normales, sin desgarros. Ligamentos cruzados anterior y posterior íntegros. Ligamentos colaterales y tendón rotuliano sin alteraciones. Cartílago articular de grosor conservado. Médula ósea de señal normal. Sin derrame articular significativo."
+    },
+    {
+        "key": "mg_bilateral",
+        "name": "Mastografía bilateral",
+        "body": "Mastografía bilateral en proyecciones craneocaudal y oblicua mediolateral. Composición mamaria por precisar en cada estudio. Sin masas, distorsiones de la arquitectura ni calcificaciones sospechosas. Piel y complejo areola pezón sin alteraciones. Regiones axilares sin adenomegalias. Sin hallazgos (categoría BI-RADS 1)."
+    },
+    {
+        "key": "do_columna_cadera",
+        "name": "Densitometría de columna y cadera",
+        "body": "Densitometría ósea por absorciometría de rayos X de doble energía (DXA) en columna lumbar y cadera. Densidad mineral ósea dentro del rango normal, con puntuación T igual o mayor a -1.0 en las regiones evaluadas. Sin artefactos que limiten la medición. Resultado compatible con densidad mineral ósea normal según los criterios de la Organización Mundial de la Salud."
+    }
+]

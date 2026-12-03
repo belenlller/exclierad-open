@@ -1,0 +1,7 @@
+{
+  "slug": "centro-prueba",
+  "marca": {"product": "Centro Prueba", "tagline": "", "vendor": "", "clinic_name": "Centro de Imagen Prueba", "clinic_short": "Centro Prueba",
+            "color_primary": "#123456", "color_nav": "#0f172a", "archivos": {}},
+  "sucursales": [], "modalidades": [], "estudios": [],
+  "fuentes": {"web": "https://ejemplo.test/ (el dominio NO resuelve al 2026-10-20; nota interna)", "redes": ["https://www.facebook.com/ejemplo.prueba/"]}
+}

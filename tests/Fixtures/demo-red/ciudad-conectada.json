@@ -1,0 +1,321 @@
+{
+ "_aviso": "TODOS LOS DATOS SON FICTICIOS. Nombres, CURP y cédulas inventados para la demostración. La CURP cumple la estructura y el dígito verificador para que el demo la acepte, pero no corresponde a ninguna persona real verificada; en el demo la validación con RENAPO está simulada.",
+ "pacientes": [
+  {
+   "id": "pac-01",
+   "nombre": "Lorena",
+   "apellido_paterno": "Ibarra",
+   "apellido_materno": "Quintero",
+   "fecha_nacimiento": "1974-03-11",
+   "sexo": "F",
+   "curp": "IAQL740311MCHBNR04",
+   "ficticio": true
+  },
+  {
+   "id": "pac-02",
+   "nombre": "Ramiro",
+   "apellido_paterno": "Ochoa",
+   "apellido_materno": "Valenzuela",
+   "fecha_nacimiento": "1965-09-02",
+   "sexo": "M",
+   "curp": "OOVR650902HCHCLM05",
+   "ficticio": true
+  },
+  {
+   "id": "pac-03",
+   "nombre": "Daniela",
+   "apellido_paterno": "Fierro",
+   "apellido_materno": "Mendoza",
+   "fecha_nacimiento": "1993-06-20",
+   "sexo": "F",
+   "curp": "FIMD930620MCHRNN03",
+   "ficticio": true
+  },
+  {
+   "id": "pac-04",
+   "nombre": "Itzel",
+   "apellido_paterno": "Carrasco",
+   "apellido_materno": "Barraza",
+   "fecha_nacimiento": "1997-12-05",
+   "sexo": "F",
+   "curp": "CABI971205MCHRRT08",
+   "ficticio": true
+  },
+  {
+   "id": "pac-05",
+   "nombre": "Santiago",
+   "apellido_paterno": "Holguín",
+   "apellido_materno": "Trevizo",
+   "fecha_nacimiento": "2018-04-14",
+   "sexo": "M",
+   "curp": "HOTS180414HCHLRNA8",
+   "ficticio": true
+  },
+  {
+   "id": "pac-06",
+   "nombre": "Esteban",
+   "apellido_paterno": "Loya",
+   "apellido_materno": "Arreola",
+   "fecha_nacimiento": "1981-01-29",
+   "sexo": "M",
+   "curp": "LOAE810129HCHYRS04",
+   "ficticio": true
+  },
+  {
+   "id": "pac-07",
+   "nombre": "Patricia",
+   "apellido_paterno": "Nevárez",
+   "apellido_materno": "Sotelo",
+   "fecha_nacimiento": "1969-08-17",
+   "sexo": "F",
+   "curp": "NESP690817MCHVTT00",
+   "ficticio": true
+  },
+  {
+   "id": "pac-08",
+   "nombre": "Gerardo",
+   "apellido_paterno": "Chávez",
+   "apellido_materno": "Prieto",
+   "fecha_nacimiento": "1988-11-03",
+   "sexo": "M",
+   "curp": "CAPG881103HCHHRR09",
+   "ficticio": true
+  }
+ ],
+ "medicos": [
+  {
+   "id": "med-01",
+   "nombre": "Dra. Mariana Soto Villalobos",
+   "especialidad": "Ginecología y Obstetricia",
+   "cedula": "9900101",
+   "cedula_especialidad": "9900102",
+   "ficticio": true
+  },
+  {
+   "id": "med-02",
+   "nombre": "Dr. Alonso Rentería Gallegos",
+   "especialidad": "Medicina Interna",
+   "cedula": "9900201",
+   "cedula_especialidad": "9900202",
+   "ficticio": true
+  },
+  {
+   "id": "med-03",
+   "nombre": "Dra. Fernanda Lucero Ríos",
+   "especialidad": "Pediatría",
+   "cedula": "9900301",
+   "cedula_especialidad": "9900302",
+   "ficticio": true
+  },
+  {
+   "id": "med-04",
+   "nombre": "Dr. Héctor Durán Olivas",
+   "especialidad": "Ortopedia",
+   "cedula": "9900401",
+   "cedula_especialidad": "9900402",
+   "ficticio": true
+  },
+  {
+   "id": "med-05",
+   "nombre": "Dra. Claudia Ponce Armendáriz",
+   "especialidad": "Endocrinología",
+   "cedula": "9900501",
+   "cedula_especialidad": "9900502",
+   "ficticio": true
+  },
+  {
+   "id": "med-06",
+   "nombre": "Dr. Ernesto Salas Grajeda",
+   "especialidad": "Urgencias (hospital)",
+   "cedula": "9900601",
+   "cedula_especialidad": "9900602",
+   "ficticio": true
+  },
+  {
+   "id": "med-07",
+   "nombre": "Dr. Julio Medina Cano",
+   "especialidad": "Radiología e Imagen",
+   "cedula": "9900701",
+   "cedula_especialidad": "9900702",
+   "ficticio": true
+  },
+  {
+   "id": "med-08",
+   "nombre": "QFB. Rosa Elena Baca Lugo",
+   "especialidad": "Responsable sanitario de laboratorio",
+   "cedula": "9900801",
+   "cedula_especialidad": null,
+   "ficticio": true
+  }
+ ],
+ "historias": {
+  "pac-01": "Tamizaje de mama y control metabólico: mastografía en un centro de imagen, química sanguínea en un laboratorio; su ginecóloga ve ambos en Exclie.",
+  "pac-02": "Diabetes tipo 2: HbA1c y perfil de lípidos en laboratorio; internista en Exclie con receta firmada con e.firma.",
+  "pac-03": "Accidente automovilístico: TC de cráneo en centro de imagen; el hospital entra por la puerta de emergencia (código azul) a alergias, medicamentos y tipo de sangre.",
+  "pac-04": "Embarazo de 24 semanas: ultrasonido obstétrico, biometría hemática y examen general de orina; obstetra en Exclie.",
+  "pac-05": "Menor de edad con tutor: radiografía de tórax y biometría hemática; pediatra en Exclie; acceso administrado por el tutor.",
+  "pac-06": "Segunda opinión: resonancia de rodilla; el paciente comparte un enlace temporal con un ortopedista que no tiene cuenta en Exclie.",
+  "pac-07": "Hipotiroidismo: TSH y T4 libre en laboratorio, ultrasonido de tiroides en imagen; endocrinóloga en Exclie.",
+  "pac-08": "Examen de ingreso laboral: radiografía de tórax, biometría y química; médico de empresa recibe solo lo autorizado."
+ },
+ "estudios_imagen": [
+  {
+   "paciente": "pac-01",
+   "modalidad": "MG",
+   "estudio": "Mastografía bilateral de tamizaje",
+   "medico_solicitante": "med-01"
+  },
+  {
+   "paciente": "pac-03",
+   "modalidad": "CT",
+   "estudio": "Tomografía simple de cráneo",
+   "medico_solicitante": "med-06"
+  },
+  {
+   "paciente": "pac-04",
+   "modalidad": "US",
+   "estudio": "Ultrasonido obstétrico segundo trimestre",
+   "medico_solicitante": "med-01"
+  },
+  {
+   "paciente": "pac-05",
+   "modalidad": "CR",
+   "estudio": "Radiografía de tórax PA",
+   "medico_solicitante": "med-03"
+  },
+  {
+   "paciente": "pac-06",
+   "modalidad": "MR",
+   "estudio": "Resonancia magnética de rodilla derecha",
+   "medico_solicitante": "med-04"
+  },
+  {
+   "paciente": "pac-07",
+   "modalidad": "US",
+   "estudio": "Ultrasonido de tiroides",
+   "medico_solicitante": "med-05"
+  },
+  {
+   "paciente": "pac-08",
+   "modalidad": "CR",
+   "estudio": "Radiografía de tórax PA (ingreso laboral)",
+   "medico_solicitante": null
+  }
+ ],
+ "laboratorio": [
+  {
+   "paciente": "pac-01",
+   "estudios": [
+    {
+     "nombre": "Glucosa",
+     "loinc": "2345-7",
+     "unidad": "mg/dL",
+     "valor": "94"
+    },
+    {
+     "nombre": "Colesterol total",
+     "loinc": "2093-3",
+     "unidad": "mg/dL",
+     "valor": "212"
+    }
+   ],
+   "medico_solicitante": "med-01"
+  },
+  {
+   "paciente": "pac-02",
+   "estudios": [
+    {
+     "nombre": "Hemoglobina A1c",
+     "loinc": "4548-4",
+     "unidad": "%",
+     "valor": "7.8"
+    },
+    {
+     "nombre": "Colesterol LDL",
+     "loinc": "13457-7",
+     "unidad": "mg/dL",
+     "valor": "138"
+    },
+    {
+     "nombre": "Triglicéridos",
+     "loinc": "2571-8",
+     "unidad": "mg/dL",
+     "valor": "190"
+    }
+   ],
+   "medico_solicitante": "med-02"
+  },
+  {
+   "paciente": "pac-04",
+   "estudios": [
+    {
+     "nombre": "Hemoglobina",
+     "loinc": "718-7",
+     "unidad": "g/dL",
+     "valor": "11.6"
+    },
+    {
+     "nombre": "Leucocitos",
+     "loinc": "6690-2",
+     "unidad": "10*3/uL",
+     "valor": "9.1"
+    }
+   ],
+   "medico_solicitante": "med-01"
+  },
+  {
+   "paciente": "pac-05",
+   "estudios": [
+    {
+     "nombre": "Hemoglobina",
+     "loinc": "718-7",
+     "unidad": "g/dL",
+     "valor": "12.9"
+    },
+    {
+     "nombre": "Leucocitos",
+     "loinc": "6690-2",
+     "unidad": "10*3/uL",
+     "valor": "11.8"
+    }
+   ],
+   "medico_solicitante": "med-03"
+  },
+  {
+   "paciente": "pac-07",
+   "estudios": [
+    {
+     "nombre": "TSH",
+     "loinc": "3016-3",
+     "unidad": "m[IU]/L",
+     "valor": "6.2"
+    },
+    {
+     "nombre": "T4 libre",
+     "loinc": "3024-7",
+     "unidad": "ng/dL",
+     "valor": "0.9"
+    }
+   ],
+   "medico_solicitante": "med-05"
+  },
+  {
+   "paciente": "pac-08",
+   "estudios": [
+    {
+     "nombre": "Hemoglobina",
+     "loinc": "718-7",
+     "unidad": "g/dL",
+     "valor": "15.1"
+    },
+    {
+     "nombre": "Glucosa",
+     "loinc": "2345-7",
+     "unidad": "mg/dL",
+     "valor": "88"
+    }
+   ],
+   "medico_solicitante": null
+  }
+ ]
+}

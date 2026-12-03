@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Cola de discos DICOM (docs/MEDIOS_DISCOS.md): arma lo pendiente, revisa el robot de quemado y borra las ISO
+  caducadas (medios.disc.keep_days; 6 horas en el demo público). Con MEDIOS_DISC_ARMAR_EN_PETICION=false es el
+  ÚNICO que arma discos (el armado sale de PHP-FPM). Solo hace falta si el servidor no corre `schedule:run`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.discos</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>rad:discos</string>
+    <string>--limpiar</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartInterval</key><integer>60</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/discos.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/discos.log</string>
+</dict>
+</plist>

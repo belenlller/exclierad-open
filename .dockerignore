@@ -1,0 +1,22 @@
+# Nunca hornear secretos ni artefactos locales en la imagen.
+.env
+.env.*
+!.env.example
+node_modules
+vendor
+.git
+# `.gitignore` YA NO se excluye: la guardia `NoSecretsInRepoTest` lo lee DENTRO del build
+# para comprobar que cubra cualquier variante de `.env`. Sin el archivo, la prueba muere con
+# «Failed to open stream» y tumba la compuerta del despliegue. Son DOS capas las que lo
+# quitaban —`.gcloudignore` primero, ésta después—: arreglar sólo una no alcanza.
+public/build
+public/hot
+public/storage
+storage/*.key
+database/*.sqlite
+tests
+.phpunit.result.cache
+README.md
+docs
+backups
+*.md

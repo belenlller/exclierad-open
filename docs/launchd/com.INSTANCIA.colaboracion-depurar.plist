@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Depuración de la colaboración (segunda revisión de seguridad 2.0, S2; docs/COLABORACION.md). Cada hora cierra las
+  sesiones vencidas, borra su foto del visor de la caché y, con CACHE_STORE=database, las filas vencidas de la tabla
+  cache. Solo hace falta si el servidor no corre `schedule:run`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.colaboracion-depurar</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>colaboracion:depurar</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartInterval</key><integer>3600</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/colaboracion-depurar.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/colaboracion-depurar.log</string>
+</dict>
+</plist>

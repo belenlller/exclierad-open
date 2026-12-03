@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Limpieza periódica del demo público (la nota de diseño interna). Cada 10 minutos pregunta si ya pasó
+  DEMO_RESTABLECER_HORAS desde la última limpieza; si toca, regresa el demo a su foto base. Fuera del demo
+  (sin DEMO_PUBLICO, con clinic_live o con otra base que DEMO_RESTABLECER_BASE) se niega y no cambia nada.
+  Solo hace falta si el servidor no corre `schedule:run`. Instalar solo en el demo, nunca en una instalación real.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.INSTANCIA.demo-restablecer</string>
+  <key>UserName</key><string>_www</string>
+  <key>GroupName</key><string>_www</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/php</string>
+    <string>/opt/INSTANCIA/app/artisan</string>
+    <string>demo:restablecer</string>
+    <string>--si-toca</string>
+  </array>
+  <key>WorkingDirectory</key><string>/opt/INSTANCIA/app</string>
+  <key>StartInterval</key><integer>600</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/opt/INSTANCIA/shared/storage/logs/demo-restablecer.log</string>
+  <key>StandardErrorPath</key><string>/opt/INSTANCIA/shared/storage/logs/demo-restablecer.log</string>
+</dict>
+</plist>

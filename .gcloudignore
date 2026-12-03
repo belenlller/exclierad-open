@@ -1,0 +1,32 @@
+# Qué NO se sube a Cloud Build. Sintaxis de .gitignore.
+#
+# ── POR QUÉ ESTE ARCHIVO SE VIGILA ─────────────────────────────────────────────────────
+# Este archivo decide qué sale de tu máquina hacia un bucket de Google. Si no excluye `.env`,
+# las llaves vivas viajan en cada despliegue. Se comprueba con:
+#     gcloud meta list-files-for-upload | grep -E '^\.env'
+# que debe devolver solo la plantilla.
+#
+# El `#!include` de abajo es lo que trae las reglas de secretos de `.gitignore`. Si alguien
+# lo quita, la fuga vuelve y nada avisa: por eso `NoSecretsInRepoTest` lo vigila.
+#
+# `.gitignore` NO se excluye a propósito: la guardia lo lee DENTRO del build para comprobar
+# que cubra cualquier variante de `.env`. Sin él, la prueba muere con «Failed to open stream»
+# y la compuerta del despliegue se cae. Una guardia que no puede correr no es una guardia.
+
+.git
+
+# Artefactos locales que el Dockerfile reconstruye de todos modos.
+node_modules
+vendor
+public/build
+database/*.sqlite
+database/curp_test.sqlite
+dev-router.php
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+graphify-out
+*.log
+
+#!include:.gitignore

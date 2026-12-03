@@ -1,0 +1,66 @@
+version: '3.8'
+services:
+  mariadb:
+    image: 'mariadb:11.8'
+    container_name: 'exclierad-mariadb'
+    ports:
+      - '3316:3306'
+    environment:
+      MYSQL_ROOT_PASSWORD: 'root'
+      MYSQL_DATABASE: 'exclierad'
+      MYSQL_USER: 'exclierad_user'
+      MYSQL_PASSWORD: 'exclierad_password'
+      MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+    volumes:
+      - 'exclierad-mariadb:/var/lib/mysql'
+    networks:
+      - exclierad-network
+    healthcheck:
+      test: ["CMD", "healthcheck-sh", "--connect", "--innodb_initialized"]
+      timeout: 20s
+      retries: 10
+
+  redis:
+    image: 'redis:alpine'
+    container_name: 'exclierad-redis'
+    ports:
+      - '6389:6379'
+    volumes:
+      - 'exclierad-redis:/data'
+    networks:
+      - exclierad-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      timeout: 10s
+      retries: 5
+
+  # Meilisearch (búsqueda) — sólo desarrollo local. En prod va autohospedado en red
+  # privada (PHI), no este contenedor. Puerto 7700.
+  meilisearch:
+    image: 'getmeili/meilisearch:v1.10'
+    container_name: 'exclierad-meilisearch'
+    ports:
+      - '7701:7700'
+    environment:
+      MEILI_MASTER_KEY: 'exclierad_meili_dev_key'
+      MEILI_ENV: 'development'
+    volumes:
+      - 'exclierad-meili:/meili_data'
+    networks:
+      - exclierad-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7700/health"]
+      timeout: 10s
+      retries: 5
+
+volumes:
+  exclierad-mariadb:
+    driver: local
+  exclierad-redis:
+    driver: local
+  exclierad-meili:
+    driver: local
+
+networks:
+  exclierad-network:
+    driver: bridge

@@ -1,0 +1,48 @@
+*.log
+.DS_Store
+# SECRETOS: nunca al repo. Patrón amplio `.env.*` con excepción para la plantilla: una lista de
+# variantes (`.env.backup`, `.env.production`) deja pasar cualquier respaldo con otro nombre.
+.env
+.env.*
+!.env.example
+# MARCAS DE CADA INSTALACIÓN: logos y datos de cada centro. Viven fuera del repo (paquetes de marca)
+# y se copian al montar cada instalación. Por el `#!include` de .gcloudignore tampoco suben a Cloud
+# Build. Solo el ejemplo ficticio se versiona.
+/config/brands/*
+!/config/brands/ejemplo.php
+/public/brands/*
+!/public/brands/ejemplo/
+/database/demos/*.sqlite
+# CIE-10 y CIE-11: no se redistribuyen (derechos de terceros; la CIE-11 es de la OMS con CC BY-ND 3.0 IGO).
+# Si una instalación pone aquí su copia para el seeder, no entra al repositorio. Se cargan con
+# `php artisan catalogos:cargar-cie <CIE10|CIE11> <archivo.csv>`.
+/database/data/cie10.csv
+/database/data/cie11.csv
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Herramientas y artefactos locales: no van al repo.
+/graphify-out
+/dev-router.php
+/database/*.sqlite
+/.claude/settings.local.json
